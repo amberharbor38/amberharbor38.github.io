@@ -1,0 +1,1246 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>丰韵犹饶_中老年女性生活方式短视频_健康穿搭与生活美学</title>
+<meta name="description" content="丰韵犹饶是一个聚焦中老年女性生活方式的短视频品牌，提供健康养生、穿搭造型、家常菜谱、旅行见闻、生活美学与人物访谈等内容，适合50岁以上女性及其家人观看。">
+<meta name="keywords" content="中老年女性视频,银发生活美学,熟龄穿搭,养生短视频,家常菜谱教程">
+<style>
+:root{
+  --bg:#faf6f1;
+  --panel:#ffffff;
+  --ink:#2c2620;
+  --ink-2:#5e5348;
+  --ink-3:#8a7d70;
+  --line:#e6dcd1;
+  --line-2:#d3c4b4;
+  --brand:#9c4f3b;
+  --brand-2:#c1765a;
+  --brand-soft:#f5e8e0;
+  --gold:#b78a3f;
+  --gold-soft:#f7efdf;
+  --sage:#5f7a63;
+  --sage-soft:#e7efe7;
+  --radius:14px;
+  --radius-s:9px;
+  --shadow:0 2px 10px rgba(80,55,35,.06);
+  --shadow-2:0 8px 26px rgba(80,55,35,.10);
+  --ann-h:38px;
+  --head-h:66px;
+  --font:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Source Han Sans SC",system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;background:var(--bg);color:var(--ink);
+  font-family:var(--font);font-size:15px;line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+h1,h2,h3,h4{margin:0;line-height:1.35;font-weight:700;letter-spacing:.01em}
+p{margin:0 0 .9em}
+ul,ol{margin:0;padding:0;list-style:none}
+button{font-family:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--brand-2);outline-offset:2px;border-radius:4px}
+
+/* ============ 吸顶公告条 + 页头 ============ */
+.sticky-wrap{position:sticky;top:0;z-index:60}
+.annbar{
+  background:linear-gradient(90deg,#8d4535,#a95c43 55%,#b0684c);
+  color:#fff2e9;font-size:13px;height:var(--ann-h);
+  display:flex;align-items:center;overflow:hidden;
+}
+.annbar-inner{
+  width:100%;max-width:1360px;margin:0 auto;padding:0 20px;
+  display:flex;align-items:center;gap:12px;min-width:0;
+}
+.annbar b{background:#fff0e4;color:#8d4535;border-radius:20px;padding:1px 9px;font-size:11.5px;font-weight:700;flex:none;letter-spacing:.04em}
+.annbar-txt{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;opacity:.96}
+.annbar-txt em{font-style:normal;color:#ffe0c9;font-weight:600}
+.annbar-more{margin-left:auto;flex:none;font-size:12.5px;border-bottom:1px solid rgba(255,255,255,.45);padding-bottom:1px}
+.annbar-more:hover{color:#fff;border-color:#fff}
+
+.site-head{
+  background:rgba(255,252,248,.94);backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);height:var(--head-h);
+}
+.head-inner{
+  max-width:1360px;margin:0 auto;padding:0 20px;height:100%;
+  display:flex;align-items:center;gap:26px;
+}
+.logo{display:flex;align-items:center;gap:10px;flex:none}
+.logo-mark{width:36px;height:36px;flex:none}
+.logo-text{font-size:21px;font-weight:800;letter-spacing:.08em;color:var(--brand)}
+.logo-sub{font-size:10.5px;letter-spacing:.22em;color:var(--ink-3);display:block;margin-top:-3px;font-weight:500}
+.nav{display:flex;gap:4px;flex-wrap:wrap;min-width:0}
+.nav a{
+  font-size:14px;color:var(--ink-2);padding:6px 10px;border-radius:8px;
+  white-space:nowrap;transition:.15s;
+}
+.nav a:hover{background:var(--brand-soft);color:var(--brand)}
+.head-tools{margin-left:auto;display:flex;align-items:center;gap:10px;flex:none}
+.search-box{display:flex;align-items:center;background:#fff;border:1px solid var(--line-2);border-radius:22px;padding:3px 4px 3px 12px}
+.search-box input{
+  border:0;background:transparent;font-size:13.5px;width:150px;padding:4px 2px;
+  color:var(--ink);font-family:inherit;
+}
+.search-box input:focus{outline:none}
+.search-box button{
+  border:0;background:var(--brand);color:#fff;border-radius:18px;
+  font-size:12.5px;padding:5px 13px;font-weight:600;
+}
+.search-box button:hover{background:#7f3d2c}
+.btn-ghost{
+  border:1px solid var(--line-2);background:#fff;color:var(--ink-2);
+  font-size:13px;padding:6px 14px;border-radius:20px;font-weight:600;
+}
+.btn-ghost:hover{border-color:var(--brand-2);color:var(--brand)}
+.menu-btn{display:none;border:1px solid var(--line-2);background:#fff;border-radius:9px;padding:6px 10px;font-size:13px;color:var(--ink-2)}
+
+/* ============ 首屏 ============ */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 380px at 88% -10%,#f6e3d6 0%,transparent 62%),
+    radial-gradient(700px 320px at 6% 110%,#eef1e4 0%,transparent 60%),
+    linear-gradient(180deg,#fffaf5,#faf6f1);
+  border-bottom:1px solid var(--line);
+}
+.hero-inner{
+  max-width:1360px;margin:0 auto;padding:46px 20px 40px;
+  display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:44px;align-items:center;
+}
+.hero-tag{
+  display:inline-flex;align-items:center;gap:8px;font-size:12.5px;font-weight:600;
+  color:var(--sage);background:var(--sage-soft);border:1px solid #d3e2d3;
+  padding:4px 13px;border-radius:20px;letter-spacing:.05em;margin-bottom:16px;
+}
+.hero-tag i{width:6px;height:6px;border-radius:50%;background:var(--sage);display:block}
+h1{
+  font-size:clamp(34px,4.6vw,54px);letter-spacing:.1em;color:var(--brand);
+  line-height:1.2;margin-bottom:6px;
+}
+.hero-lead{
+  font-size:17px;color:var(--ink-2);max-width:34em;margin:14px 0 8px;
+}
+.hero-lead strong{color:var(--ink);font-weight:700}
+.hero-points{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 22px}
+.hero-points span{
+  font-size:12.5px;color:var(--ink-2);background:#fff;border:1px solid var(--line);
+  border-radius:16px;padding:3px 12px;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.btn-main{
+  background:var(--brand);color:#fff;font-weight:700;font-size:14.5px;
+  padding:11px 26px;border-radius:26px;border:0;box-shadow:0 6px 16px rgba(156,79,59,.24);
+}
+.btn-main:hover{background:#833f2d}
+.btn-line{
+  background:#fff;color:var(--brand);border:1.5px solid var(--brand-2);
+  font-weight:700;font-size:14.5px;padding:10px 24px;border-radius:26px;
+}
+.btn-line:hover{background:var(--brand-soft)}
+.hero-stats{display:flex;gap:26px;margin-top:26px;flex-wrap:wrap}
+.hero-stats div{min-width:88px}
+.hero-stats b{display:block;font-size:21px;color:var(--brand);letter-spacing:.02em}
+.hero-stats small{font-size:12px;color:var(--ink-3);letter-spacing:.06em}
+
+.hero-visual{position:relative;min-height:330px}
+.hero-frame{
+  position:relative;background:#fff;border:1px solid var(--line);
+  border-radius:20px;box-shadow:var(--shadow-2);padding:14px;
+  max-width:470px;margin-left:auto;
+}
+.hero-frame-head{display:flex;align-items:center;gap:7px;margin-bottom:10px}
+.hero-frame-head i{width:8px;height:8px;border-radius:50%;background:#e5d5c6;display:block}
+.hero-frame-head i:first-child{background:var(--brand-2)}
+.hero-frame-head span{font-size:11.5px;color:var(--ink-3);margin-left:auto;letter-spacing:.1em}
+.hero-video{
+  border-radius:12px;overflow:hidden;position:relative;background:#f3ece4;
+}
+.hero-video img{width:100%;height:auto;aspect-ratio:16/10;object-fit:cover}
+.hero-play{
+  position:absolute;inset:0;display:flex;align-items:center;justify-content:center;
+  background:linear-gradient(180deg,rgba(44,38,32,.04),rgba(44,38,32,.3));
+}
+.hero-play span{
+  width:56px;height:56px;border-radius:50%;background:rgba(255,255,255,.92);
+  display:flex;align-items:center;justify-content:center;box-shadow:0 6px 18px rgba(0,0,0,.2);
+}
+.hero-play svg{width:20px;height:20px;margin-left:3px;fill:var(--brand)}
+.hero-cap{font-size:13px;color:var(--ink-2);margin-top:10px;line-height:1.6}
+.hero-cap b{color:var(--ink)}
+.hero-float{
+  position:absolute;left:-14px;bottom:34px;background:#fff;border:1px solid var(--line);
+  border-radius:12px;box-shadow:var(--shadow-2);padding:10px 14px;font-size:12.5px;color:var(--ink-2);
+  max-width:200px;
+}
+.hero-float b{color:var(--brand);display:block;font-size:15px;letter-spacing:.04em}
+.hero-scribble{position:absolute;right:-6px;top:-16px;width:96px;opacity:.7}
+
+/* ============ 布局 ============ */
+.layout{
+  max-width:1360px;margin:0 auto;padding:0 20px 40px;
+  display:grid;grid-template-columns:186px minmax(0,1fr) 254px;gap:30px;
+  align-items:start;
+}
+.side-l,.side-r{position:sticky;top:calc(var(--ann-h) + var(--head-h) + 16px);align-self:start}
+.channel-nav{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  padding:14px 12px;box-shadow:var(--shadow);
+}
+.side-title{
+  font-size:11.5px;letter-spacing:.2em;color:var(--ink-3);font-weight:700;
+  padding:0 6px 8px;border-bottom:1px dashed var(--line-2);margin-bottom:8px;
+}
+.channel-nav a{
+  display:flex;align-items:center;gap:8px;font-size:14px;color:var(--ink-2);
+  padding:7px 8px;border-radius:8px;transition:.15s;
+}
+.channel-nav a:hover{background:var(--brand-soft);color:var(--brand);padding-left:12px}
+.channel-nav a i{
+  width:5px;height:5px;border-radius:50%;background:var(--line-2);flex:none;
+}
+.channel-nav a:hover i{background:var(--brand-2)}
+.side-note{
+  margin-top:14px;background:var(--gold-soft);border:1px solid #ecdcc0;
+  border-radius:var(--radius-s);padding:11px 12px;font-size:12.5px;color:#7a5c2a;line-height:1.65;
+}
+.side-note b{display:block;color:#6b4e1f;margin-bottom:3px;letter-spacing:.05em}
+
+.side-card{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  padding:15px 14px;box-shadow:var(--shadow);margin-bottom:16px;
+}
+.rank-list li{display:flex;gap:9px;padding:8px 0;border-bottom:1px dashed var(--line);font-size:13.5px}
+.rank-list li:last-child{border-bottom:0;padding-bottom:0}
+.rank-list .no{
+  width:19px;height:19px;border-radius:5px;background:#f1e7dc;color:var(--ink-3);
+  font-size:11.5px;font-weight:700;display:flex;align-items:center;justify-content:center;flex:none;margin-top:2px;
+}
+.rank-list li:nth-child(1) .no{background:var(--brand);color:#fff}
+.rank-list li:nth-child(2) .no{background:var(--brand-2);color:#fff}
+.rank-list li:nth-child(3) .no{background:var(--gold);color:#fff}
+.rank-list a{color:var(--ink-2);line-height:1.5}
+.rank-list a:hover{color:var(--brand)}
+.rank-list small{display:block;color:var(--ink-3);font-size:11.5px;margin-top:1px}
+
+.updates-mini li{padding:8px 0;border-bottom:1px dashed var(--line);font-size:13px;color:var(--ink-2);line-height:1.55}
+.updates-mini li:last-child{border-bottom:0}
+.updates-mini b{color:var(--ink);font-weight:600}
+.updates-mini time{display:block;font-size:11.5px;color:var(--ink-3);margin-top:1px}
+
+.main{min-width:0}
+
+/* 板块通用 */
+.section{margin-bottom:38px;scroll-margin-top:calc(var(--ann-h) + var(--head-h) + 14px)}
+.sec-head{display:flex;align-items:flex-end;gap:12px;margin-bottom:16px;flex-wrap:wrap}
+.sec-head h2{
+  font-size:20.5px;letter-spacing:.03em;position:relative;padding-left:13px;
+}
+.sec-head h2::before{
+  content:"";position:absolute;left:0;top:5px;bottom:5px;width:4px;border-radius:2px;
+  background:linear-gradient(180deg,var(--brand-2),var(--gold));
+}
+.sec-head p{font-size:12.5px;color:var(--ink-3);margin:0 0 2px}
+.sec-head .sec-link{margin-left:auto;font-size:12.5px;color:var(--brand);border-bottom:1px solid #e3c3b5;padding-bottom:1px}
+.sec-head .sec-link:hover{color:#833f2d}
+
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow)}
+
+/* 领域概览 */
+.overview{padding:22px 24px}
+.overview p{color:var(--ink-2);font-size:14.8px;line-height:1.92}
+.overview p:last-of-type{margin-bottom:14px}
+.overview-tags{display:flex;flex-wrap:wrap;gap:8px;border-top:1px dashed var(--line-2);padding-top:14px}
+.overview-tags span{
+  font-size:12.5px;background:var(--brand-soft);color:#8a4532;border-radius:6px;padding:3px 10px;
+}
+
+/* 精选卡片 */
+.card-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.card{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:.18s;min-width:0;
+}
+.card:hover{transform:translateY(-3px);box-shadow:var(--shadow-2);border-color:#dcc8b8}
+.card-thumb{position:relative;background:#efe6dc}
+.card-thumb img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
+.card-type{
+  position:absolute;left:9px;top:9px;font-size:11px;font-weight:700;letter-spacing:.06em;
+  background:rgba(255,252,248,.94);color:var(--brand);border-radius:5px;padding:2px 8px;
+}
+.card-body{padding:13px 14px 14px;display:flex;flex-direction:column;flex:1}
+.card-body h3{font-size:15.5px;margin-bottom:6px;letter-spacing:.01em}
+.card-body h3 a:hover{color:var(--brand)}
+.card-desc{font-size:13px;color:var(--ink-2);line-height:1.68;margin-bottom:10px;flex:1}
+.card-tags{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}
+.card-tags span{font-size:11.5px;color:var(--ink-3);background:#f6efe8;border-radius:4px;padding:1px 7px}
+.card-meta{
+  display:flex;align-items:center;gap:10px;font-size:11.5px;color:var(--ink-3);
+  border-top:1px dashed var(--line);padding-top:9px;
+}
+.card-meta .score{color:var(--gold);font-weight:700;font-size:12.5px}
+.card-meta .hot{margin-left:auto;color:var(--brand-2);font-weight:600}
+
+/* 最新更新列表 */
+.update-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 26px;padding:6px 22px}
+.update-list li{
+  display:flex;gap:12px;padding:12px 0;border-bottom:1px dashed var(--line);align-items:flex-start;
+}
+.update-list li:nth-last-child(-n+2){border-bottom:0}
+.update-list time{
+  font-size:11.5px;color:var(--brand-2);background:var(--brand-soft);border-radius:5px;
+  padding:1px 7px;flex:none;margin-top:3px;font-weight:600;letter-spacing:.02em;
+}
+.update-list .u-name{font-size:14px;font-weight:600;color:var(--ink)}
+.update-list .u-desc{font-size:12.8px;color:var(--ink-3);line-height:1.6;margin-top:1px}
+
+/* 分类入口 */
+.cat-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.cat-item{
+  display:block;background:var(--panel);border:1px solid var(--line);border-radius:var(--radius-s);
+  padding:14px 15px;transition:.16s;
+}
+.cat-item:hover{border-color:var(--brand-2);background:#fffaf6;transform:translateY(-2px)}
+.cat-item b{display:block;font-size:15px;color:var(--ink);margin-bottom:3px}
+.cat-item small{font-size:12px;color:var(--ink-3);line-height:1.5;display:block}
+.cat-item em{font-size:11.5px;color:var(--brand-2);font-style:normal;display:block;margin-top:7px;font-weight:600}
+
+/* 深度解析 */
+.deep{padding:26px 30px}
+.deep h3{
+  font-size:17px;margin:24px 0 10px;padding-left:11px;border-left:3px solid var(--brand-2);
+  letter-spacing:.02em;
+}
+.deep h3:first-of-type{margin-top:6px}
+.deep p{font-size:14.6px;color:var(--ink-2);line-height:1.95}
+.deep ul{margin:0 0 14px}
+.deep ul li{
+  font-size:14.4px;color:var(--ink-2);line-height:1.85;padding-left:18px;position:relative;margin-bottom:7px;
+}
+.deep ul li::before{
+  content:"";position:absolute;left:2px;top:11px;width:6px;height:6px;border-radius:50%;
+  background:var(--gold);opacity:.7;
+}
+.deep ul li b{color:var(--ink)}
+.deep-quote{
+  background:linear-gradient(90deg,var(--gold-soft),#fdfaf3);
+  border-left:3px solid var(--gold);border-radius:0 10px 10px 0;
+  padding:13px 18px;font-size:14px;color:#6d5326;margin:16px 0;line-height:1.8;
+}
+
+/* 体验路径 */
+.path-wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.path-step{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  padding:16px 16px 18px;position:relative;box-shadow:var(--shadow);
+}
+.path-step .step-no{
+  font-size:11.5px;font-weight:700;letter-spacing:.14em;color:#fff;background:var(--brand);
+  border-radius:5px;padding:2px 8px;display:inline-block;margin-bottom:9px;
+}
+.path-step:nth-child(2) .step-no{background:var(--brand-2)}
+.path-step:nth-child(3) .step-no{background:var(--gold)}
+.path-step:nth-child(4) .step-no{background:var(--sage)}
+.path-step h4{font-size:14.5px;margin-bottom:6px}
+.path-step p{font-size:12.9px;color:var(--ink-2);line-height:1.7;margin:0}
+.path-step p+p{margin-top:6px}
+
+/* FAQ */
+.faq-list{padding:6px 22px 10px}
+.faq-list details{border-bottom:1px dashed var(--line)}
+.faq-list details:last-child{border-bottom:0}
+.faq-list summary{
+  list-style:none;cursor:pointer;padding:13px 28px 13px 0;position:relative;
+  font-size:14.8px;font-weight:600;color:var(--ink);line-height:1.55;
+}
+.faq-list summary::-webkit-details-marker{display:none}
+.faq-list summary::after{
+  content:"+";position:absolute;right:4px;top:11px;font-size:19px;color:var(--brand-2);
+  font-weight:400;line-height:1;transition:.2s;
+}
+.faq-list details[open] summary::after{content:"−";color:var(--brand)}
+.faq-list details[open] summary{color:var(--brand)}
+.faq-a{padding:0 12px 15px 0;font-size:13.9px;color:var(--ink-2);line-height:1.85}
+.faq-a b{color:var(--ink)}
+
+/* 评论 */
+.comment-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px}
+.comment{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius-s);
+  padding:13px 15px;box-shadow:var(--shadow);min-width:0;
+}
+.comment-head{display:flex;align-items:center;gap:8px;margin-bottom:7px}
+.avatar{
+  width:26px;height:26px;border-radius:50%;flex:none;color:#fff;font-size:12px;font-weight:700;
+  display:flex;align-items:center;justify-content:center;letter-spacing:0;
+}
+.comment-head b{font-size:13px;color:var(--ink);font-weight:600}
+.comment-head time{font-size:11px;color:var(--ink-3);margin-left:auto}
+.comment p{font-size:13px;color:var(--ink-2);line-height:1.72;margin:0}
+.comment .c-target{color:var(--brand);font-weight:600}
+
+/* 资讯 */
+.news-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.news-item{
+  display:flex;gap:13px;background:var(--panel);border:1px solid var(--line);
+  border-radius:var(--radius);padding:12px;box-shadow:var(--shadow);min-width:0;
+}
+.news-item img{width:104px;height:78px;border-radius:8px;object-fit:cover;flex:none;background:#efe6dc}
+.news-item h4{font-size:14px;line-height:1.5;margin-bottom:4px}
+.news-item h4 a:hover{color:var(--brand)}
+.news-item p{font-size:12.6px;color:var(--ink-3);line-height:1.6;margin:0}
+.news-item time{font-size:11.5px;color:var(--brand-2);font-weight:600}
+
+/* 相关推荐标签索引 */
+.rel-tags{display:flex;flex-wrap:wrap;gap:9px;padding:18px 22px}
+.rel-tags a{
+  font-size:13.5px;color:var(--ink-2);background:#fff;border:1px solid var(--line-2);
+  border-radius:20px;padding:6px 15px;transition:.15s;
+}
+.rel-tags a:hover{background:var(--brand);color:#fff;border-color:var(--brand)}
+.rel-tags a span{font-size:11.5px;color:var(--ink-3);margin-left:5px}
+.rel-tags a:hover span{color:#f6ddd2}
+
+/* 时间线 */
+.timeline{padding:20px 24px}
+.tl-row{display:flex;gap:16px;position:relative;padding-bottom:20px}
+.tl-row:last-child{padding-bottom:0}
+.tl-row::before{
+  content:"";position:absolute;left:52px;top:16px;bottom:-4px;width:1px;background:var(--line-2);
+}
+.tl-row:last-child::before{display:none}
+.tl-date{
+  width:52px;flex:none;font-size:12px;color:var(--brand);font-weight:700;line-height:1.4;
+  padding-top:1px;text-align:left;letter-spacing:.02em;
+}
+.tl-dot{
+  width:9px;height:9px;border-radius:50%;background:var(--brand-2);flex:none;margin-top:6px;
+  box-shadow:0 0 0 3px #faf6f1;position:relative;z-index:1;
+}
+.tl-body h4{font-size:14.5px;margin-bottom:3px}
+.tl-body p{font-size:13px;color:var(--ink-2);line-height:1.68;margin:0}
+
+/* 筛选交互 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+.filter-bar button{
+  border:1px solid var(--line-2);background:#fff;color:var(--ink-2);border-radius:18px;
+  font-size:13px;padding:5px 15px;font-weight:600;transition:.15s;
+}
+.filter-bar button:hover{border-color:var(--brand-2);color:var(--brand)}
+.filter-bar button[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.empty-tip{
+  display:none;padding:26px;text-align:center;font-size:14px;color:var(--ink-3);
+  background:var(--panel);border:1px dashed var(--line-2);border-radius:var(--radius);
+}
+
+/* 页尾 */
+.site-foot{
+  background:#2f2823;color:#c9beb2;margin-top:20px;font-size:13.5px;
+}
+.foot-inner{max-width:1360px;margin:0 auto;padding:40px 20px 22px}
+.foot-top{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:30px;margin-bottom:28px}
+.foot-brand .logo-text{color:#f0ddd0}
+.foot-brand .logo-sub{color:#8d8075}
+.foot-brand p{font-size:13px;color:#a89b8f;line-height:1.8;margin:12px 0 0;max-width:30em}
+.foot-col h4{font-size:13.5px;color:#f0e6dc;margin-bottom:11px;letter-spacing:.08em}
+.foot-col a{display:block;font-size:13px;color:#a89b8f;padding:3px 0}
+.foot-col a:hover{color:#f0ddd0}
+.foot-bottom{
+  border-top:1px solid #453b33;padding-top:18px;display:flex;gap:18px;flex-wrap:wrap;
+  font-size:12px;color:#8d8075;line-height:1.8;
+}
+.foot-bottom .fb-right{margin-left:auto;text-align:right}
+
+@media (max-width:1180px){
+  .layout{grid-template-columns:170px minmax(0,1fr);gap:24px}
+  .side-r{position:static;grid-column:1/-1;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+  .side-r .side-card{margin-bottom:0}
+  .card-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .comment-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .cat-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+}
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:30px}
+  .hero-visual{min-height:0}
+  .hero-frame{margin:0 auto}
+  .nav{display:none}
+  .head-tools .btn-ghost{display:none}
+  .menu-btn{display:block}
+  .nav.open{
+    display:flex;position:absolute;top:calc(var(--ann-h) + var(--head-h));left:0;right:0;
+    background:#fffdfa;border-bottom:1px solid var(--line);padding:12px 20px;
+    box-shadow:var(--shadow-2);gap:6px;
+  }
+  .search-box input{width:110px}
+  .path-wrap{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .deep{padding:22px}
+}
+@media (max-width:860px){
+  .layout{grid-template-columns:1fr}
+  .side-l{position:static;order:2}
+  .channel-nav{display:flex;flex-wrap:wrap;gap:6px;padding:12px}
+  .channel-nav .side-title{width:100%;border-bottom:0;margin-bottom:2px;padding-bottom:2px}
+  .channel-nav a{padding:5px 12px;background:#f7f0e9;font-size:13px}
+  .channel-nav a i{display:none}
+  .side-note{width:100%;margin-top:10px}
+  .side-r{grid-template-columns:1fr}
+  .main{order:1}
+  .update-list{grid-template-columns:1fr;padding:6px 18px}
+  .update-list li:nth-last-child(-n+2){border-bottom:1px dashed var(--line)}
+  .update-list li:last-child{border-bottom:0}
+  .news-list{grid-template-columns:1fr}
+  .cat-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .foot-top{grid-template-columns:1fr 1fr}
+}
+@media (max-width:740px){
+  :root{--ann-h:36px;--head-h:60px}
+  body{font-size:14.5px}
+  .annbar-inner{padding:0 14px;gap:8px}
+  .annbar-more{display:none}
+  .head-inner{padding:0 14px;gap:12px}
+  .logo-text{font-size:18px}
+  .logo-mark{width:31px;height:31px}
+  .search-box{display:none}
+  .hero-inner{padding:28px 14px 30px}
+  .hero-lead{font-size:15.5px}
+  .hero-float{display:none}
+  .hero-stats{gap:18px;margin-top:20px}
+  .hero-stats b{font-size:18px}
+  .layout{padding:0 14px 30px;gap:20px}
+  .card-grid{grid-template-columns:1fr}
+  .comment-grid{grid-template-columns:1fr}
+  .path-wrap{grid-template-columns:1fr}
+  .overview,.deep,.timeline{padding:18px}
+  .faq-list,.update-list{padding-left:16px;padding-right:16px}
+  .news-item img{width:88px;height:70px}
+  .foot-top{grid-template-columns:1fr;gap:22px}
+  .foot-bottom .fb-right{margin-left:0;text-align:left}
+  .sec-head h2{font-size:18.5px}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="sticky-wrap">
+  <div class="annbar">
+    <div class="annbar-inner">
+      <b>本周更新</b>
+      <span class="annbar-txt">11 月 23 日上线《冬季暖汤十二道》第 4 集 · <em>新增 9 条穿搭档案</em> · 11 月 21 日「熟龄通勤造型」专题开播</span>
+      <a class="annbar-more" href="/#updates">查看更新</a>
+    </div>
+  </div>
+
+  <header class="site-head">
+    <div class="head-inner">
+      <a class="logo" href="/#top" aria-label="丰韵犹饶首页">
+        <svg class="logo-mark" viewBox="0 0 40 40" aria-hidden="true">
+          <circle cx="20" cy="20" r="19" fill="#f5e8e0"/>
+          <path d="M20 8c3.6 3.2 5.4 7.2 5.4 11.4 0 3-1 5.6-2.6 7.8 1.9-.4 3.6-1.4 5-2.9-.4 4.4-3.4 8.3-7.8 9.4-4.4-1.1-7.4-5-7.8-9.4 1.4 1.5 3.1 2.5 5 2.9-1.6-2.2-2.6-4.8-2.6-7.8C14.6 15.2 16.4 11.2 20 8z" fill="#9c4f3b"/>
+          <circle cx="20" cy="24.4" r="2.6" fill="#b78a3f"/>
+        </svg>
+        <span>
+          <span class="logo-text">丰韵犹饶</span>
+          <span class="logo-sub">FENGYUN YOURAO</span>
+        </span>
+      </a>
+      <nav class="nav" id="mainNav" aria-label="主导航">
+        <a href="/#featured">精选</a>
+        <a href="/#updates">最新更新</a>
+        <a href="/#channels">频道</a>
+        <a href="/#deep">深度解析</a>
+        <a href="/#path">观看路径</a>
+        <a href="/#faq">常见问题</a>
+        <a href="/#comments">观众说</a>
+      </nav>
+      <div class="head-tools">
+        <div class="search-box">
+          <input id="siteSearch" type="search" placeholder="搜索节目 / 菜谱 / 造型" aria-label="站内搜索">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+        <a class="btn-ghost" href="/#comments">加入观众群</a>
+        <button class="menu-btn" type="button" id="menuBtn" aria-expanded="false" aria-controls="mainNav">菜单</button>
+      </div>
+    </div>
+  </header>
+</div>
+
+<section class="hero" id="top">
+  <div class="hero-inner">
+    <div>
+      <span class="hero-tag"><i></i>熟龄女性生活方式 · 每周三更</span>
+      <h1>丰韵犹饶</h1>
+      <p class="hero-lead">一个为中老年女性拍摄的生活方式短视频品牌：从<strong>熟龄穿搭</strong>、家常汤谱，到旅居见闻与人物访谈，用镜头记录五十岁之后依然丰盈的日常。</p>
+      <div class="hero-points">
+        <span>熟龄穿搭档案</span>
+        <span>四季家常菜谱</span>
+        <span>旅居慢行记</span>
+        <span>人物访谈</span>
+        <span>身体养护</span>
+      </div>
+      <div class="hero-actions">
+        <a class="btn-main" href="/#featured">看本期精选</a>
+        <a class="btn-line" href="/#channels">按频道浏览</a>
+      </div>
+      <div class="hero-stats">
+        <div><b>1,240+</b><small>已上线视频</small></div>
+        <div><b>86 位</b><small>常驻讲述人</small></div>
+        <div><b>9 年</b><small>持续更新</small></div>
+      </div>
+    </div>
+
+    <div class="hero-visual">
+      <svg class="hero-scribble" viewBox="0 0 96 60" aria-hidden="true">
+        <path d="M4 46c14-8 24-24 34-38 4 12 14 26 26 36" fill="none" stroke="#c1765a" stroke-width="2" stroke-linecap="round" stroke-dasharray="4 5"/>
+      </svg>
+      <div class="hero-frame">
+        <div class="hero-frame-head"><i></i><i></i><i></i><span>本期主推</span></div>
+        <div class="hero-video">
+          <img src="https://picsum.photos/seed/fengyun-shoutiao11/800/500" width="800" height="500" alt="熟龄女性在庭院中整理围巾的短视频画面" loading="lazy">
+          <div class="hero-play" aria-hidden="true">
+            <span><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
+          </div>
+        </div>
+        <p class="hero-cap"><b>《一条围巾的六种系法》</b> · 第 12 期熟龄造型课，用时 6 分 40 秒，讲清脖颈线条与围巾宽度的搭配关系。</p>
+      </div>
+      <div class="hero-float">
+        <b>今日 09:30</b>
+        「秋冬汤谱」第 4 集已上线，白萝卜牛腩汤火候要点全讲。
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="layout">
+  <!-- 左频道索引 -->
+  <aside class="side-l">
+    <nav class="channel-nav" id="channels" aria-label="频道索引">
+      <p class="side-title">频道索引</p>
+      <a href="/#channels"><i></i>熟龄穿搭</a>
+      <a href="/#channels"><i></i>家常菜谱</a>
+      <a href="/#channels"><i></i>身体养护</a>
+      <a href="/#channels"><i></i>旅居慢行</a>
+      <a href="/#channels"><i></i>人物访谈</a>
+      <a href="/#channels"><i></i>手工与园艺</a>
+      <a href="/#channels"><i></i>家庭关系</a>
+      <a href="/#channels"><i></i>银发理财</a>
+      <a href="/#channels"><i></i>妆发课堂</a>
+      <a href="/#channels"><i></i>影像记录</a>
+      <a href="/#channels"><i></i>戏曲与歌</a>
+      <a href="/#channels"><i></i>社区活动</a>
+    </nav>
+    <div class="side-note">
+      <b>本周专题</b>
+      「一件大衣穿十年」：从面料、版型到改衣，11 月 21 日起连续五集更新。
+    </div>
+  </aside>
+
+  <!-- 主内容 -->
+  <main class="main">
+
+    <!-- 1 领域概览 -->
+    <section class="section" id="overview">
+      <div class="sec-head">
+        <h2>这个领域里都有什么</h2>
+        <p>先弄清内容版图，再决定从哪一类看起</p>
+      </div>
+      <div class="panel overview">
+        <p>丰韵犹饶所覆盖的内容，属于「熟龄女性生活方式视频」这一大类。它不等同于养生讲座，也不只是穿搭教学，而是把五十岁之后真实生活里反复出现的场景拆成可看的短片：早上怎么熬一锅不腥的鱼汤，换季时怎样把旧毛衣改成围脖，去一趟徽州看老宅该留几天，和成年子女谈钱该怎么开口。</p>
+        <p>从内容方向看，大致可分为四组。第一组是<strong>日常技艺</strong>，包括家常菜谱、烘焙、腌制、缝补改衣与园艺，特点是步骤清晰、可当场照做。第二组是<strong>形象与身体</strong>，涵盖熟龄穿搭、妆发、体态训练、关节养护与睡眠调理，强调在自身条件下做减法。第三组是<strong>外部世界</strong>，包括旅居慢行、城市漫步、博物馆与戏曲，用慢节奏记录见闻。第四组是<strong>人与关系</strong>，包括人物访谈、家庭沟通、退休后的时间安排与银发理财常识。</p>
+        <p>当前值得关注的几个具体方向：一是「熟龄通勤造型」系列，把职场穿搭逻辑平移到退休后的社交场合；二是「四季汤谱」，按节气给出汤料搭配与火候节点；三是「一个人的旅居」，记录单人出行的住宿、饮食与安全细节；四是「她们的第二职业」访谈，讲述五十岁后重新开始工作的真实路径。这四条线在 2026 年下半年更新最密集，也最容易作为入门入口。</p>
+        <div class="overview-tags">
+          <span>熟龄穿搭</span><span>四季汤谱</span><span>关节养护</span><span>单人旅居</span>
+          <span>旧衣改造</span><span>退休再就业</span><span>家庭沟通</span><span>戏曲赏析</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2 精选内容推荐 -->
+    <section class="section" id="featured">
+      <div class="sec-head">
+        <h2>本期精选节目</h2>
+        <p>九档可完整观看的系列，按更新顺序排列</p>
+        <a class="sec-link" href="/#updates">全部更新</a>
+      </div>
+      <div class="card-grid" id="featuredGrid">
+
+        <article class="card">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/fengyun-chuanda01/400/300" width="400" height="300" alt="熟龄女性大衣造型示范画面" loading="lazy">
+            <span class="card-type">穿搭</span>
+          </div>
+          <div class="card-body">
+            <h3>一件大衣穿十年</h3>
+            <p class="card-desc">从羊绒与羊毛混纺的区别讲起，示范三种改袖长方案，并给出旧大衣翻新的成本区间，适合已有大衣想延长使用年限的观众。</p>
+            <div class="card-tags"><span>熟龄穿搭</span><span>改衣</span><span>面料</span></div>
+            <div class="card-meta"><span class="score">9.1</span><span>5 集</span><span class="hot">更新至第 3 集</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/fengyun-tangpu02/400/300" width="400" height="300" alt="白萝卜牛腩汤出锅画面" loading="lazy">
+            <span class="card-type">菜谱</span>
+          </div>
+          <div class="card-body">
+            <h3>冬季暖汤十二道</h3>
+            <p class="card-desc">按节气排序的十二款家常汤，每集讲清一个关键节点：牛腩焯水的温度、萝卜下锅的时机、盐量控制和隔夜汤的处理方式。</p>
+            <div class="card-tags"><span>家常菜谱</span><span>汤谱</span><span>节气饮食</span></div>
+            <div class="card-meta"><span class="score">8.8</span><span>12 集</span><span class="hot">第 4 集今日上线</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/fengyun-lvju03/400/300" width="400" height="300" alt="徽州老宅天井与青石地面画面" loading="lazy">
+            <span class="card-type">旅居</span>
+          </div>
+          <div class="card-body">
+            <h3>一个人的徽州七日</h3>
+            <p class="card-desc">单人出行的完整记录：住哪类民宿更安静、包车与公交的取舍、雨天备选路线，以及六十五岁以上购票与步行的实际体力消耗。</p>
+            <div class="card-tags"><span>旅居慢行</span><span>徽州</span><span>单人出行</span></div>
+            <div class="card-meta"><span class="score">9.3</span><span>7 集</span><span class="hot">已完结</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/fengyun-weijin04/400/300" width="400" height="300" alt="不同宽度围巾在颈部的系法展示" loading="lazy">
+            <span class="card-type">造型</span>
+          </div>
+          <div class="card-body">
+            <h3>一条围巾的六种系法</h3>
+            <p class="card-desc">把围巾宽度、脖颈线条与外套领型放在一起讲，六种系法各自对应什么场合，哪种显脸小、哪种容易显臃肿，逐条对比。</p>
+            <div class="card-tags"><span>熟龄穿搭</span><span>配饰</span><span>通勤造型</span></div>
+            <div class="card-meta"><span class="score">8.6</span><span>单集</span><span class="hot">本周热播</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/fengyun-xiguan05/400/300" width="400" height="300" alt="清晨拉伸与关节活动的示范画面" loading="lazy">
+            <span class="card-type">养护</span>
+          </div>
+          <div class="card-body">
+            <h3>膝关节的清晨十分钟</h3>
+            <p class="card-desc">由康复师出镜的十分钟晨间序列，重点讲解下蹲深度、上下楼发力顺序与护膝佩戴时机，动作可在床边完成。</p>
+            <div class="card-tags"><span>身体养护</span><span>关节</span><span>晨练</span></div>
+            <div class="card-meta"><span class="score">9.0</span><span>8 集</span><span class="hot">更新至第 6 集</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/fengyun-fangtan06/400/300" width="400" height="300" alt="退休后重新工作的女性在店中整理货品" loading="lazy">
+            <span class="card-type">访谈</span>
+          </div>
+          <div class="card-body">
+            <h3>她们的第二职业</h3>
+            <p class="card-desc">访谈八位五十岁后重新工作的女性：开社区花店、做民宿管家、考取营养师、做陪诊服务，谈收入预期、体力边界和家人的态度。</p>
+            <div class="card-tags"><span>人物访谈</span><span>退休再就业</span><span>收入</span></div>
+            <div class="card-meta"><span class="score">9.4</span><span>8 集</span><span class="hot">更新至第 5 集</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/fengyun-jiuyi07/400/300" width="400" height="300" alt="旧毛衣拆线后重新编织的桌面场景" loading="lazy">
+            <span class="card-type">手工</span>
+          </div>
+          <div class="card-body">
+            <h3>旧毛衣改围脖</h3>
+            <p class="card-desc">一件起球毛衣的完整改造流程：拆线、缩绒、锁边与缝合，附针号对照表和常见失败点，半小时可完成一件。</p>
+            <div class="card-tags"><span>手工与园艺</span><span>旧衣改造</span><span>编织</span></div>
+            <div class="card-meta"><span class="score">8.4</span><span>3 集</span><span class="hot">已完结</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/fengyun-zhifa08/400/300" width="400" height="300" alt="银发女士在镜前整理发型" loading="lazy">
+            <span class="card-type">妆发</span>
+          </div>
+          <div class="card-body">
+            <h3>白发也可以剪短</h3>
+            <p class="card-desc">围绕白发留长还是剪短的选择，给出脸型与发量的判断方法，并演示三种不需要染发的短发轮廓，附打理工具清单。</p>
+            <div class="card-tags"><span>妆发课堂</span><span>白发护理</span><span>短发</span></div>
+            <div class="card-meta"><span class="score">8.7</span><span>4 集</span><span class="hot">更新至第 2 集</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/fengyun-caiqian09/400/300" width="400" height="300" alt="两代人在餐桌前交谈的画面" loading="lazy">
+            <span class="card-type">关系</span>
+          </div>
+          <div class="card-body">
+            <h3>和子女谈钱的三次对话</h3>
+            <p class="card-desc">用三个真实情境拆解代际沟通：帮不帮付首付、退休金要不要交给子女打理、大额支出如何提前告知，附可直接照用的表达句式。</p>
+            <div class="card-tags"><span>家庭关系</span><span>银发理财</span><span>代际沟通</span></div>
+            <div class="card-meta"><span class="score">8.9</span><span>3 集</span><span class="hot">已完结</span></div>
+          </div>
+        </article>
+
+      </div>
+      <div class="empty-tip" id="emptyTip">没有找到匹配的节目，换个关键词试试，例如「汤」「围巾」「旅居」。</div>
+    </section>
+
+    <!-- 3 最新更新 -->
+    <section class="section" id="updates">
+      <div class="sec-head">
+        <h2>最新更新与播出动态</h2>
+        <p>2026 年 11 月 20 日至 11 月 25 日</p>
+      </div>
+      <div class="panel">
+        <ul class="update-list">
+          <li><time>今天 09:30</time><div><div class="u-name">冬季暖汤十二道 · 第 4 集</div><div class="u-desc">白萝卜牛腩汤上线，重点讲焯水温度与萝卜下锅时机。</div></div></li>
+          <li><time>今天 08:10</time><div><div class="u-name">膝关节的清晨十分钟 · 第 6 集</div><div class="u-desc">新增上下楼发力顺序演示，康复师现场纠正三个常见错误。</div></div></li>
+          <li><time>昨天 21:10</time><div><div class="u-name">她们的第二职业 · 第 5 集</div><div class="u-desc">民宿管家这一期的收入结构与体力边界，附排班表。</div></div></li>
+          <li><time>昨天 19:40</time><div><div class="u-name">一件大衣穿十年 · 第 3 集</div><div class="u-desc">改袖长三种方案上线，含改衣店询价参考区间。</div></div></li>
+          <li><time>11 月 23 日</time><div><div class="u-name">熟龄通勤造型 · 专题开播</div><div class="u-desc">首集讲外套与内搭的层次关系，六套搭配逐一出镜。</div></div></li>
+          <li><time>11 月 23 日</time><div><div class="u-name">白发也可以剪短 · 第 2 集</div><div class="u-desc">三种短发轮廓上线，附不需染发的打理顺序。</div></div></li>
+          <li><time>11 月 22 日</time><div><div class="u-name">旧毛衣改围脖 · 补录片段</div><div class="u-desc">新增针号对照表与锁边失败点，时长延长至 14 分钟。</div></div></li>
+          <li><time>11 月 21 日</time><div><div class="u-name">一个人的徽州七日 · 花絮</div><div class="u-desc">雨天备选路线单独成片，补上公交转乘的实际耗时。</div></div></li>
+          <li><time>11 月 20 日</time><div><div class="u-name">和子女谈钱的三次对话 · 上线</div><div class="u-desc">三集连播，第三集附可直接照用的沟通句式清单。</div></div></li>
+          <li><time>11 月 20 日</time><div><div class="u-name">戏曲与歌 · 越剧选段解析</div><div class="u-desc">《梁山伯与祝英台》十八相送唱段的咬字与气口讲解。</div></div></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 4 分类入口 + 筛选 -->
+    <section class="section" id="categories">
+      <div class="sec-head">
+        <h2>按类别找内容</h2>
+        <p>八个主要垂类，可直接筛选上方精选节目</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="精选节目分类筛选">
+        <button type="button" data-filter="all" aria-pressed="true">全部</button>
+        <button type="button" data-filter="穿搭" aria-pressed="false">穿搭造型</button>
+        <button type="button" data-filter="菜谱" aria-pressed="false">家常菜谱</button>
+        <button type="button" data-filter="养护" aria-pressed="false">身体养护</button>
+        <button type="button" data-filter="旅居" aria-pressed="false">旅居慢行</button>
+        <button type="button" data-filter="访谈" aria-pressed="false">人物访谈</button>
+        <button type="button" data-filter="手工" aria-pressed="false">手工园艺</button>
+        <button type="button" data-filter="妆发" aria-pressed="false">妆发课堂</button>
+        <button type="button" data-filter="关系" aria-pressed="false">家庭关系</button>
+      </div>
+      <div class="cat-grid">
+        <a class="cat-item" href="/#featured"><b>熟龄穿搭</b><small>大衣、围巾、通勤造型与旧衣改造</small><em>24 个系列</em></a>
+        <a class="cat-item" href="/#featured"><b>家常菜谱</b><small>四季汤谱、腌渍、面点与一人食</small><em>38 个系列</em></a>
+        <a class="cat-item" href="/#featured"><b>身体养护</b><small>关节、睡眠、体态与慢病日常管理</small><em>19 个系列</em></a>
+        <a class="cat-item" href="/#featured"><b>旅居慢行</b><small>单人出行、城市漫步与博物馆路线</small><em>16 个系列</em></a>
+        <a class="cat-item" href="/#featured"><b>人物访谈</b><small>第二职业、独居生活与家庭选择</small><em>12 个系列</em></a>
+        <a class="cat-item" href="/#featured"><b>手工园艺</b><small>编织、改衣、阳台种植与插花</small><em>21 个系列</em></a>
+        <a class="cat-item" href="/#featured"><b>妆发课堂</b><small>白发护理、短发轮廓与日常底妆</small><em>14 个系列</em></a>
+        <a class="cat-item" href="/#featured"><b>家庭关系</b><small>代际沟通、银发理财与时间安排</small><em>9 个系列</em></a>
+      </div>
+    </section>
+
+    <!-- 5 深度解析 -->
+    <section class="section" id="deep">
+      <div class="sec-head">
+        <h2>深度解析：熟龄内容怎么挑、怎么看</h2>
+        <p>以具体类型与具体节目为例</p>
+      </div>
+      <div class="panel deep">
+        <h3>一、熟龄穿搭与年轻穿搭，差别到底在哪</h3>
+        <p>很多人把熟龄穿搭理解成"颜色素一点、款式宽松一点"，这是误解。真正的差别在三个具体维度：<b>轮廓重心</b>、<b>面料垂坠</b>和<b>活动余量</b>。年轻人的造型可以把重心放在肩线和腰线，靠紧身剪裁制造锐利感；五十岁之后，肩颈线条与腰腹变化让这种做法收益下降，重心更适合落在纵向垂直线条上，比如长外套的门襟、直筒裤的中缝。</p>
+        <p>《一件大衣穿十年》第三集把这件事讲得很具体：同一件大衣，袖长改短 2 厘米、肩线内收 1 厘米，视觉上就挺括了许多，成本远低于换新衣。判断标准也不玄：穿上后抬臂是否受限、坐下时前襟是否绷开、内搭厚度能否容纳。这三点过不了，再好看也不适合日常。</p>
+        <ul>
+          <li><b>轮廓重心：</b>优先纵向线条，避免横向切断的短款与宽腰带。</li>
+          <li><b>面料垂坠：</b>羊毛混纺优于硬挺化纤，垂感好则显瘦。</li>
+          <li><b>活动余量：</b>以抬臂、坐下、上下楼三个动作测试，不以静态试穿为准。</li>
+        </ul>
+
+        <h3>二、汤谱类内容，为什么有的照着做就失败</h3>
+        <p>家常汤谱看似简单，失败往往出在三个节点：焯水温度、下料顺序和盐的投放时机。《冬季暖汤十二道》的处理方式是每集只讲一个关键节点，其余步骤快速带过。第 4 集白萝卜牛腩汤，全片核心就是"冷水下锅、沸腾前撇沫"这一句，因为蛋白质凝固的温度决定了汤色清浊。</p>
+        <p>对比同类节目可以发现，讲得清楚的汤谱通常有三个共同点：给出可量化的时间与温度、说明失败后的补救方式、区分一人食与家庭份量。只报食材不报火候的节目，实际可操作性会明显偏低。</p>
+
+        <h3>三、身体养护类内容，需要先分清三种性质</h3>
+        <p>这一类内容最容易混淆。按性质大致可分三种：<b>康复训练</b>、<b>日常活动</b>与<b>疾病管理</b>。康复训练由治疗师出镜、针对具体症状，比如《膝关节的清晨十分钟》里对下蹲深度的限定；日常活动是普适的舒展与步行建议；疾病管理涉及用药与指标，必须由医生讲解，普通博主不应越界。</p>
+        <div class="deep-quote">判断依据很直接：看讲述人是否标明执业身份，看是否给出禁忌人群，看是否强调"出现疼痛立即停止"。三条都缺，当作娱乐内容看即可，不要照做。</div>
+
+        <h3>四、旅居内容里的实用信息密度</h3>
+        <p>《一个人的徽州七日》之所以被反复推荐，是因为它把风景之外的部分讲足了：民宿选在巷子深处还是主街、包车一天的实际价格区间、六十五岁以上景区购票需要哪些证件、雨天备选路线的步行时长。这些信息决定了单人出行是否可行。</p>
+        <p>看旅居类内容时，可以按四个问题筛选：住的具体位置、交通的实际耗时、体力消耗的量化描述、突发情况的处理。只拍风景不谈成本的片子，观赏价值大于参考价值。</p>
+
+        <h3>五、访谈类内容怎么读才不被带偏</h3>
+        <p>《她们的第二职业》这类节目，价值不在"励志"，而在具体数字：启动成本多少、月收入区间、每天投入几小时、身体能不能撑住。《她们的第二职业》第 5 集讲民宿管家，明确给出排班表与旺季连续工作时长。看访谈时如果只记住情绪不记住数字，参考价值会大打折扣。</p>
+        <p>比较不同访谈的方法也简单：同一职业找两到三个讲述人，看收入区间是否重合、困难描述是否一致。重合度高的部分，可信度更高。</p>
+      </div>
+    </section>
+
+    <!-- 6 观看路径 -->
+    <section class="section" id="path">
+      <div class="sec-head">
+        <h2>第一次看，按这个顺序</h2>
+        <p>从易上手的类型进入，再按兴趣展开</p>
+      </div>
+      <div class="path-wrap">
+        <div class="path-step">
+          <span class="step-no">STEP 01</span>
+          <h4>先看单集技艺类</h4>
+          <p>从《一条围巾的六种系法》《旧毛衣改围脖》这类单集开始，三十分钟内能看完并当场试做，快速判断讲述风格是否合口味。</p>
+          <p>判断标准：步骤是否可复现。</p>
+        </div>
+        <div class="path-step">
+          <span class="step-no">STEP 02</span>
+          <h4>再进系列节目</h4>
+          <p>确定偏好后进入《冬季暖汤十二道》或《一件大衣穿十年》。系列节目有递进关系，建议按集数顺序看，跳看容易漏掉前置条件。</p>
+          <p>判断标准：是否讲清失败点。</p>
+        </div>
+        <div class="path-step">
+          <span class="step-no">STEP 03</span>
+          <h4>看访谈与旅居</h4>
+          <p>《她们的第二职业》《一个人的徽州七日》信息密度高但节奏慢，适合整段空闲时观看，边看边记数字比连刷更有效。</p>
+          <p>判断标准：有无具体成本与耗时。</p>
+        </div>
+        <div class="path-step">
+          <span class="step-no">STEP 04</span>
+          <h4>回到养护与关系</h4>
+          <p>《膝关节的清晨十分钟》《和子女谈钱的三次对话》涉及身体与家庭，建议单独看、单独消化，不与其他类型混刷。</p>
+          <p>判断标准：讲述人是否标明身份。</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7 FAQ -->
+    <section class="section" id="faq">
+      <div class="sec-head">
+        <h2>常见问题</h2>
+        <p>观众最常问的六个问题</p>
+      </div>
+      <div class="panel faq-list">
+        <details>
+          <summary>熟龄穿搭类节目一般多久更新一次？</summary>
+          <div class="faq-a">常规节奏是每周一集，遇专题（如「熟龄通勤造型」）会调整为一周两集。像《一件大衣穿十年》这类五集短系列，通常在两周内播完，之后进入下一主题。想追特定系列，可以看页面顶部的更新公告，那里会写清当周上线集数。</div>
+        </details>
+        <details>
+          <summary>《一件大衣穿十年》和《一条围巾的六种系法》有什么区别？</summary>
+          <div class="faq-a">前者是系列节目，讲的是<b>衣物本身的使用周期</b>：面料判断、版型修正、改衣渠道与成本，适合已有大衣想延长寿命的人。后者是单集造型课，讲的是<b>配饰与领型的即时搭配</b>，看完就能用。<b>前者重决策，后者重操作</b>，两者可以配合看。</div>
+        </details>
+        <details>
+          <summary>第一次接触，从哪个节目开始看比较好？</summary>
+          <div class="faq-a">如果时间零散，先看《一条围巾的六种系法》或《旧毛衣改围脖》，单集六七分钟，看完能立刻动手。如果想找长期跟看的系列，《冬季暖汤十二道》门槛最低，跟着做不容易失败。若更关心身体，《膝关节的清晨十分钟》建议先看第 1 集的动作说明再往下。</div>
+        </details>
+        <details>
+          <summary>家常汤谱类内容，评判标准通常是什么？</summary>
+          <div class="faq-a">主要看四点：<b>是否给出可量化的火候与时间</b>、<b>是否说明失败后的补救</b>、<b>是否区分份量</b>、<b>是否讲清食材替换空间</b>。只列食材不报节点的汤谱，实际照做成功率低。《冬季暖汤十二道》每集只深讲一个节点，属于信息集中型。</div>
+        </details>
+        <details>
+          <summary>身体养护类内容可以照着练吗？</summary>
+          <div class="faq-a">要分性质。标明执业身份、给出禁忌人群、强调疼痛即停的节目，可以作为参考；只讲动作不讲适用条件的，建议当作了解而非训练依据。已有明确关节疾病或正在用药的观众，还是应先咨询医生，视频内容不能替代面诊。</div>
+        </details>
+        <details>
+          <summary>旅居类节目里的价格和路线，现在还准吗？</summary>
+          <div class="faq-a">节目录制与上线之间通常有两到三周间隔，价格会有浮动。《一个人的徽州七日》给出的包车区间、民宿价位属于 2026 年 10 月至 11 月的实际支出，出行前建议再核对一次。路线与步行时长参考价值更稳定，受季节影响较小。</div>
+        </details>
+      </div>
+    </section>
+
+    <!-- 8 用户评论 -->
+    <section class="section" id="comments">
+      <div class="sec-head">
+        <h2>观众在说什么</h2>
+        <p>来自节目评论区与观众群的近期留言</p>
+      </div>
+      <div class="comment-grid">
+        <div class="comment"><div class="comment-head"><span class="avatar" style="background:#9c4f3b">陈</span><b>陈素芬</b><time>11-25</time></div><p>照着<span class="c-target">《冬季暖汤十二道》</span>第 4 集做的牛腩汤，汤色确实清了，以前一直以为是火太大。</p></div>
+        <div class="comment"><div class="comment-head"><span class="avatar" style="background:#b78a3f">林</span><b>林秀云</b><time>11-24</time></div><p>围巾那期看了三遍，第二种系法我脖子短，试了确实不压脸。就是第三种我系出来总歪。</p></div>
+        <div class="comment"><div class="comment-head"><span class="avatar" style="background:#5f7a63">赵</span><b>赵慧兰</b><time>11-24</time></div><p>膝关节那期讲下蹲深度很实用，但我觉得节奏偏慢，可以再紧凑一点。<span class="c-target">康复师</span>口齿很清楚。</p></div>
+        <div class="comment"><div class="comment-head"><span class="avatar" style="background:#c1765a">吴</span><b>吴建平</b><time>11-23</time></div><p>我是替我妈看的，<span class="c-target">《她们的第二职业》</span>第 5 集那个排班表挺真实，比讲大道理有用。</p></div>
+        <div class="comment"><div class="comment-head"><span class="avatar" style="background:#8a7d70">周</span><b>周美华</b><time>11-23</time></div><p>旧毛衣改围脖那集，我拆线拆断了两根，建议开头多说一句怎么找起针的位置。</p></div>
+        <div class="comment"><div class="comment-head"><span class="avatar" style="background:#9c4f3b">孙</span><b>孙丽君</b><time>11-22</time></div><p>徽州七日看完了，包车那段价格跟我们十月去的时候差不多，可信。雨天路线很实用。</p></div>
+        <div class="comment"><div class="comment-head"><span class="avatar" style="background:#b78a3f">郑</span><b>郑桂英</b><time>11-22</time></div><p>大衣改袖长这段真没想到，我这件穿了六年，改一下还能再穿。就是不知道我们这边改衣店收多少。</p></div>
+        <div class="comment"><div class="comment-head"><span class="avatar" style="background:#5f7a63">钱</span><b>钱志强</b><time>11-21</time></div><p>和子女谈钱那三集，我跟我儿子一起看的，气氛有点尴尬但确实聊开了，句式照着说就行。</p></div>
+        <div class="comment"><div class="comment-head"><span class="avatar" style="background:#c1765a">冯</span><b>冯雅琴</b><time>11-21</time></div><p>白发剪短那期我犹豫了半年，看完第 2 集去剪了，三种轮廓里我选了最短那种，挺满意。</p></div>
+        <div class="comment"><div class="comment-head"><span class="avatar" style="background:#8a7d70">韩</span><b>韩玉珍</b><time>11-20</time></div><p>越剧十八相送那期咬字讲得细，但配的画面有点少，希望能多放几段原唱对照。</p></div>
+        <div class="comment"><div class="comment-head"><span class="avatar" style="background:#9c4f3b">杨</span><b>杨淑华</b><time>11-20</time></div><p>整体节奏我挺喜欢，不快不慢。就是有些系列更新太慢，等一集要一周。</p></div>
+        <div class="comment"><div class="comment-head"><span class="avatar" style="background:#b78a3f">朱</span><b>朱秀英</b><time>11-19</time></div><p>汤谱看到现在最满意的是盐量那部分，以前总是咸了再加水，越加越难喝。</p></div>
+        <div class="comment"><div class="comment-head"><span class="avatar" style="background:#5f7a63">许</span><b>许建华</b><time>11-19</time></div><p>建议汤谱出一集素汤，家里老人不吃牛羊肉，现在十二道里荤的占多数。</p></div>
+        <div class="comment"><div class="comment-head"><span class="avatar" style="background:#c1765a">何</span><b>何凤兰</b><time>11-18</time></div><p>《熟龄通勤造型》第一天就看了，六套里第四套最适合我，外套长度刚好盖住胯。</p></div>
+        <div class="comment"><div class="comment-head"><span class="avatar" style="background:#8a7d70">吕</span><b>吕晓红</b><time>11-18</time></div><p>讲得都挺细，但我个人不太喜欢访谈类，节奏慢，看着容易走神。技艺类是我的菜。</p></div>
+        <div class="comment"><div class="comment-head"><span class="avatar" style="background:#9c4f3b">施</span><b>施美玲</b><time>11-17</time></div><p>手工那几集材料清单能放出来就好了，边看边买总怕买错针号。</p></div>
+      </div>
+    </section>
+
+    <!-- 9 相关资讯 -->
+    <section class="section" id="news">
+      <div class="sec-head">
+        <h2>相关资讯</h2>
+        <p>本月与熟龄内容相关的行业动态</p>
+      </div>
+      <div class="news-list">
+        <article class="news-item">
+          <img src="https://picsum.photos/seed/fengyun-news01/600/400" width="600" height="400" alt="熟龄造型节目拍摄现场灯位布置" loading="lazy">
+          <div>
+            <h4><a href="/#news">「熟龄通勤造型」专题 11 月 23 日开播</a></h4>
+            <time>2026-11-23</time>
+            <p>六套搭配连续更新，首集讲外套与内搭的层次关系，附带购衣预算区间。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <img src="https://picsum.photos/seed/fengyun-news02/600/400" width="600" height="400" alt="冬季汤谱节目食材摆盘拍摄" loading="lazy">
+          <div>
+            <h4><a href="/#news">四季汤谱新增节气索引页</a></h4>
+            <time>2026-11-21</time>
+            <p>十二道汤按节气重排，新增食材替换清单，方便按当季菜价调整。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <img src="https://picsum.photos/seed/fengyun-news03/600/400" width="600" height="400" alt="社区活动室里中老年女性集体学习" loading="lazy">
+          <div>
+            <h4><a href="/#news">银发内容观众群像调查发布</a></h4>
+            <time>2026-11-18</time>
+            <p>调查显示五十岁以上女性观众更关注可操作步骤，而非纯观赏型内容。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <img src="https://picsum.photos/seed/fengyun-news04/600/400" width="600" height="400" alt="旧衣改造工作台上的剪刀与线轴" loading="lazy">
+          <div>
+            <h4><a href="/#news">旧衣改造系列补录锁边教程</a></h4>
+            <time>2026-11-16</time>
+            <p>针对观众反馈的拆线断裂问题，新增起针位置与工具选择说明。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <img src="https://picsum.photos/seed/fengyun-news05/600/400" width="600" height="400" alt="旅居民宿院落清晨光线" loading="lazy">
+          <div>
+            <h4><a href="/#news">单人旅居系列确定第二季取景地</a></h4>
+            <time>2026-11-12</time>
+            <p>第二季转向闽北与浙西，重点记录县城交通与住宿成本的实际变化。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <img src="https://picsum.photos/seed/fengyun-news06/600/400" width="600" height="400" alt="康复师在工作室演示关节动作" loading="lazy">
+          <div>
+            <h4><a href="/#news">身体养护板块引入执业身份标注</a></h4>
+            <time>2026-11-09</time>
+            <p>涉及训练与疾病管理的内容，统一在片头标注讲述人执业信息与禁忌提示。</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 10 相关推荐 -->
+    <section class="section" id="related">
+      <div class="sec-head">
+        <h2>延伸方向</h2>
+        <p>看完主推节目后可以接着看的主题</p>
+      </div>
+      <div class="panel rel-tags">
+        <a href="/#featured">羊绒与羊毛混纺鉴别<span>面料</span></a>
+        <a href="/#featured">一人食的汤量控制<span>菜谱</span></a>
+        <a href="/#featured">阳台冬季种植<span>园艺</span></a>
+        <a href="/#featured">退休后的时间表<span>生活安排</span></a>
+        <a href="/#featured">六十岁后的第一次独行<span>旅居</span></a>
+        <a href="/#featured">改衣店怎么挑<span>旧衣改造</span></a>
+        <a href="/#featured">不染发的日常打理<span>妆发</span></a>
+        <a href="/#featured">陪诊服务的真实日常<span>访谈</span></a>
+      </div>
+    </section>
+
+    <!-- 11 时间线 -->
+    <section class="section" id="timeline">
+      <div class="sec-head">
+        <h2>品牌九年时间线</h2>
+        <p>从第一条视频到今天的更新节奏</p>
+      </div>
+      <div class="panel timeline">
+        <div class="tl-row">
+          <div class="tl-date">2017<br>年秋</div>
+          <div class="tl-dot"></div>
+          <div class="tl-body"><h4>第一条视频上线</h4><p>《旧毛衣怎么收》拍摄于家中阳台，全长 4 分钟，是丰韵犹饶最早的一条内容。</p></div>
+        </div>
+        <div class="tl-row">
+          <div class="tl-date">2019<br>年 3 月</div>
+          <div class="tl-dot"></div>
+          <div class="tl-body"><h4>家常菜谱频道开播</h4><p>首季《四季汤谱》八集，确立"每集只讲一个关键节点"的拍摄方式。</p></div>
+        </div>
+        <div class="tl-row">
+          <div class="tl-date">2021<br>年 6 月</div>
+          <div class="tl-dot"></div>
+          <div class="tl-body"><h4>引入执业身份标注</h4><p>身体养护类内容开始统一标注讲述人资质，成为后续所有节目的标准做法。</p></div>
+        </div>
+        <div class="tl-row">
+          <div class="tl-date">2023<br>年 10 月</div>
+          <div class="tl-dot"></div>
+          <div class="tl-body"><h4>人物访谈系列启动</h4><p>《她们的第二职业》第一季上线，记录五十岁后重新工作的六位女性。</p></div>
+        </div>
+        <div class="tl-row">
+          <div class="tl-date">2025<br>年 4 月</div>
+          <div class="tl-dot"></div>
+          <div class="tl-body"><h4>旅居慢行频道成立</h4><p>《一个人的徽州七日》成为该频道首个完整系列，单人出行成为固定选题方向。</p></div>
+        </div>
+        <div class="tl-row">
+          <div class="tl-date">2026<br>年 11 月</div>
+          <div class="tl-dot"></div>
+          <div class="tl-body"><h4>熟龄通勤造型专题开播</h4><p>11 月 23 日上线，把职场穿搭逻辑平移到退休后的社交场合，六集连播。</p></div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- 右辅助栏 -->
+  <aside class="side-r">
+    <div class="side-card">
+      <p class="side-title">本周热看榜</p>
+      <ul class="rank-list">
+        <li><span class="no">1</span><div><a href="/#featured">她们的第二职业 · 第 5 集</a><small>民宿管家的排班与收入</small></div></li>
+        <li><span class="no">2</span><div><a href="/#featured">冬季暖汤十二道 · 第 4 集</a><small>白萝卜牛腩汤火候</small></div></li>
+        <li><span class="no">3</span><div><a href="/#featured">一条围巾的六种系法</a><small>脖颈线条与宽度搭配</small></div></li>
+        <li><span class="no">4</span><div><a href="/#featured">一件大衣穿十年 · 第 3 集</a><small>改袖长三种方案</small></div></li>
+        <li><span class="no">5</span><div><a href="/#featured">膝关节的清晨十分钟</a><small>上下楼发力顺序</small></div></li>
+        <li><span class="no">6</span><div><a href="/#featured">一个人的徽州七日</a><small>单人出行成本记录</small></div></li>
+      </ul>
+    </div>
+
+    <div class="side-card">
+      <p class="side-title">近三日动态</p>
+      <ul class="updates-mini">
+        <li><b>冬季暖汤十二道</b> 第 4 集上线<time>今天 09:30</time></li>
+        <li><b>膝关节的清晨十分钟</b> 第 6 集<time>今天 08:10</time></li>
+        <li><b>她们的第二职业</b> 第 5 集<time>昨天 21:10</time></li>
+        <li><b>一件大衣穿十年</b> 第 3 集<time>昨天 19:40</time></li>
+        <li><b>熟龄通勤造型</b> 专题开播<time>11 月 23 日</time></li>
+      </ul>
+    </div>
+
+    <div class="side-card">
+      <p class="side-title">讲述人</p>
+      <ul class="rank-list">
+        <li><span class="no">李</span><div><a href="/#featured">李佩华</a><small>熟龄穿搭 · 造型课 42 集</small></div></li>
+        <li><span class="no">王</span><div><a href="/#featured">王月娥</a><small>家常菜谱 · 汤谱 38 集</small></div></li>
+        <li><span class="no">周</span><div><a href="/#featured">周明辉</a><small>康复师 · 关节养护 19 集</small></div></li>
+        <li><span class="no">沈</span><div><a href="/#featured">沈慧珍</a><small>旅居慢行 · 单人出行 16 集</small></div></li>
+      </ul>
+    </div>
+  </aside>
+</div>
+
+<footer class="site-foot">
+  <div class="foot-inner">
+    <div class="foot-top">
+      <div class="foot-brand">
+        <span class="logo-text">丰韵犹饶</span>
+        <span class="logo-sub">FENGYUN YOURAO</span>
+        <p>一个为中老年女性拍摄的生活方式短视频品牌，九年持续更新，用具体的步骤、具体的成本与具体的数字，记录五十岁之后依然丰盈的日常。</p>
+      </div>
+      <div class="foot-col">
+        <h4>内容频道</h4>
+        <a href="/#channels">熟龄穿搭</a>
+        <a href="/#channels">家常菜谱</a>
+        <a href="/#channels">身体养护</a>
+        <a href="/#channels">旅居慢行</a>
+        <a href="/#channels">人物访谈</a>
+      </div>
+      <div class="foot-col">
+        <h4>栏目入口</h4>
+        <a href="/#featured">本期精选</a>
+        <a href="/#updates">最新更新</a>
+        <a href="/#deep">深度解析</a>
+        <a href="/#path">观看路径</a>
+        <a href="/#timeline">时间线</a>
+      </div>
+      <div class="foot-col">
+        <h4>观众服务</h4>
+        <a href="/#faq">常见问题</a>
+        <a href="/#comments">观众留言</a>
+        <a href="/#news">相关资讯</a>
+        <a href="/#related">延伸方向</a>
+        <a href="/#top">回到顶部</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2017–2026 丰韵犹饶 内容工作室 · 站内节目为示例条目，评分与热度为示例数据</span>
+      <span class="fb-right">页面内容更新时间：2026 年 11 月 25 日</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  /* 移动端菜单 */
+  var menuBtn = document.getElementById('menuBtn');
+  var nav = document.getElementById('mainNav');
+  if(menuBtn && nav){
+    menuBtn.addEventListener('click', function(){
+      var open = nav.classList.toggle('open');
+      menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      menuBtn.textContent = open ? '收起' : '菜单';
+    });
+    nav.addEventListener('click', function(e){
+      if(e.target.tagName === 'A' && nav.classList.contains('open')){
+        nav.classList.remove('open');
+        menuBtn.setAttribute('aria-expanded','false');
+        menuBtn.textContent = '菜单';
+      }
+    });
+  }
+
+  /* 分类筛选 */
+  var grid = document.getElementById('featuredGrid');
+  var cards = grid ? Array.prototype.slice.call(grid.querySelectorAll('.card')) : [];
+  var emptyTip = document.getElementById('emptyTip');
+  var buttons = Array.prototype.slice.call(document.querySelectorAll('.filter-bar button'));
+
+  function applyFilter(type){
+    var shown = 0;
+    cards.forEach(function(card){
+      var tag = card.querySelector('.card-type');
+      var t = tag ? tag.textContent.trim() : '';
+      var hit = (type === 'all') || (t === type);
+      card.style.display = hit ? '' : 'none';
+      if(hit) shown++;
+    });
+    if(emptyTip) emptyTip.style.display = shown === 0 ? 'block' : 'none';
+    buttons.forEach(function(b){
+      b.setAttribute('aria-pressed', b.getAttribute('data-filter') === type ? 'true' : 'false');
+    });
+  }
+  buttons.forEach(function(b){
+    b.addEventListener('click', function(){
+      applyFilter(b.getAttribute('data-filter'));
+    });
+  });
+
+  /* 站内搜索 */
+  var input = document.getElementById('siteSearch');
+  var searchBtn = document.getElementById('searchBtn');
+  function doSearch(){
+    if(!input) return;
+    var q = input.value.trim().toLowerCase();
+    if(!q){
+      cards.forEach(function(c){ c.style.display = ''; });
+      if(emptyTip) emptyTip.style.display = 'none';
+      buttons.forEach(function(b){ b.setAttribute('aria-pressed', b.getAttribute('data-filter')==='all'?'true':'false'); });
+      return;
+    }
+    var shown = 0;
+    cards.forEach(function(card){
+      var txt = card.textContent.toLowerCase();
+      var hit = txt.indexOf(q) > -1;
+      card.style.display = hit ? '' : 'none';
+      if(hit) shown++;
+    });
+    if(emptyTip) emptyTip.style.display = shown === 0 ? 'block' : 'none';
+    buttons.forEach(function(b){ b.setAttribute('aria-pressed','false'); });
+    var sec = document.getElementById('featured');
+    if(sec) sec.scrollIntoView({behavior:'smooth', block:'start'});
+  }
+  if(searchBtn) searchBtn.addEventListener('click', doSearch);
+  if(input){
+    input.addEventListener('keydown', function(e){
+      if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+    });
+  }
+})();
+</script>
+</body>
+  </html>
